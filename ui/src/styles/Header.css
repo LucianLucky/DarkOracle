@@ -1,0 +1,64 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #5a8bff, #6ae4ff);
+  color: #0b1220;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  box-shadow: 0 10px 30px rgba(106, 228, 255, 0.25);
+}
+
+.headline {
+  margin: 0;
+  font-size: 18px;
+}
+
+.header__controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.address-input {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.address-input label {
+  font-size: 12px;
+  color: #9ab0d0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.address-input input {
+  width: 240px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  color: #e8eefb;
+}
+
+.address-input input:focus {
+  outline: none;
+  border-color: #6ae4ff;
+}

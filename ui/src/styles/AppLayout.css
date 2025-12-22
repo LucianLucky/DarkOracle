@@ -1,0 +1,121 @@
+.app-surface {
+  min-height: 100vh;
+  padding: 32px 28px 56px;
+  background: radial-gradient(circle at 20% 20%, rgba(110, 120, 255, 0.12), transparent 25%),
+              radial-gradient(circle at 80% 0%, rgba(56, 189, 248, 0.2), transparent 30%),
+              #060911;
+  color: #e8eefb;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(18, 25, 38, 0.9), rgba(18, 25, 38, 0.7));
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.45);
+  margin: 12px 0 24px;
+}
+
+.hero h2 {
+  margin: 8px 0;
+  font-size: 28px;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  color: #b6c4e0;
+  max-width: 640px;
+  margin: 8px 0 0;
+}
+
+.stat-block {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  min-width: 260px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.stat-label {
+  margin: 0;
+  color: #9ab0d0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.stat-value {
+  margin: 4px 0 0;
+  font-weight: 600;
+  color: #e8eefb;
+  word-break: break-all;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.panel {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(10, 14, 22, 0.9);
+  padding: 18px;
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.35);
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.predictions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eyebrow {
+  color: #82a1ff;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  margin: 0;
+}
+
+.lead,
+.note {
+  color: #9ab0d0;
+}
+
+.note {
+  margin: 12px 0;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-top: 6px;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+}

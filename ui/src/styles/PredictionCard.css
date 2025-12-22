@@ -1,0 +1,132 @@
+.prediction-card {
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(15, 19, 28, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.prediction-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.prediction-title {
+  margin: 2px 0;
+  font-size: 20px;
+}
+
+.timestamp {
+  color: #8fa4c4;
+  margin: 0;
+}
+
+.badge--finalized {
+  background: rgba(92, 224, 151, 0.18);
+  color: #7df2b6;
+  border: 1px solid rgba(92, 224, 151, 0.5);
+}
+
+.badge--live {
+  background: rgba(255, 193, 80, 0.18);
+  color: #ffd28f;
+  border: 1px solid rgba(255, 193, 80, 0.5);
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.option-tile {
+  border-radius: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #e8eefb;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.12s ease, transform 0.12s ease, background 0.12s ease;
+}
+
+.option-tile--selected {
+  border-color: #6ae4ff;
+  background: rgba(106, 228, 255, 0.12);
+}
+
+.option-tile:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.option-index {
+  display: inline-block;
+  font-weight: 700;
+  color: #82a1ff;
+  margin-right: 6px;
+}
+
+.option-label {
+  font-weight: 600;
+}
+
+.actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.results-block {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.block-title {
+  color: #9ab0d0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 12px;
+  margin: 0 0 8px;
+}
+
+.count-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.count-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.count-label {
+  color: #c0d3ff;
+  font-size: 13px;
+}
+
+.count-value {
+  font-weight: 700;
+  color: #e8eefb;
+}
+
+.count {
+  margin: 0;
+}
+
+.count.note {
+  margin: 0;
+  color: #9ab0d0;
+}
